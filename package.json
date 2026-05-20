@@ -1,0 +1,14 @@
+{
+  "name": "@semantic-core/engine",
+  "version": "1.0.0",
+  "description": "Universal Semantic Core Framework – LLM-agnostic, ERP-agnostic, embeddable",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node examples/demo.js",
+    "test": "node test/core.test.js",
+    "dev": "node --watch examples/demo.js"
+  },
+  "keywords": ["semantic", "nlp", "erp", "intent", "llm-agnostic"],
+  "license": "MIT"
+}
